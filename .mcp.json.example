@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "sparc2": {
+      "command": "node",
+      "args": [
+        "/Users/adithyarao/.nvm/versions/node/v20.17.0/lib/node_modules/@agentics.org/sparc2/sparc2-mcp-wrapper.js"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "your_openai_api_key_here",
+        "E2B_API_KEY": "your_e2b_api_key_here",
+        "SPARC2_CONFIG_PATH": "/Users/adithyarao/Library/CloudStorage/GoogleDrive-adithya.rao@scaleai.ca/My Drive/Code/Acc - GoldenEye/sparc/config/sparc2-config.toml",
+        "SPARC2_AGENT_CONFIG_PATH": "/Users/adithyarao/Library/CloudStorage/GoogleDrive-adithya.rao@scaleai.ca/My Drive/Code/Acc - GoldenEye/sparc/config/agent-config.toml",
+        "OPENAI_MODEL": "gpt-4o"
+      }
+    }
+  }
+}

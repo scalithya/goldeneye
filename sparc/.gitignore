@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Deno cache
+.deno/
+
+# Node modules (if using npm)
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

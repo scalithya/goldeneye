@@ -1,0 +1,8 @@
+openai>=1.14.0
+tavily-python>=0.3.5
+requests>=2.31.0
+pymongo>=4.6.0
+python-dotenv>=1.0.0
+flask>=3.0.0
+flask-cors>=4.0.0
+tqdm>=4.65.0

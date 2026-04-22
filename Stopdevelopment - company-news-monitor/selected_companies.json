@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Cohere",
+    "description": "Enterprise AI platform providing large language models and NLP solutions for businesses",
+    "website": "https://cohere.com",
+    "industry": "AI/ML",
+    "stage": "Series D",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "Gatik",
+    "description": "Autonomous vehicle technology for middle-mile logistics, operating commercial routes for Walmart",
+    "website": "https://gatik.ai",
+    "industry": "Autonomous Vehicles",
+    "stage": "Series C",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "Waabi",
+    "description": "AI-first approach to autonomous trucking, founded by Uber ATG leader Raquel Urtasun",
+    "website": "https://waabi.ai",
+    "industry": "Autonomous Vehicles",
+    "stage": "Series B",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "Ada",
+    "description": "AI-powered customer service automation platform used by major enterprises",
+    "website": "https://ada.cx",
+    "industry": "Customer Service AI",
+    "stage": "Series C",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "SnapCommerce",
+    "description": "Conversational AI for travel and hospitality booking",
+    "website": "https://snapcommerce.com",
+    "industry": "Travel Tech",
+    "stage": "Series B",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "Clearco",
+    "description": "Revenue-based financing for e-commerce and SaaS companies",
+    "website": "https://clear.co",
+    "industry": "Fintech",
+    "stage": "Series C",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "ApplyBoard",
+    "description": "Platform connecting international students with educational institutions",
+    "website": "https://applyboard.com",
+    "industry": "EdTech",
+    "stage": "Unicorn",
+    "location": {"city": "Waterloo", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "Properly",
+    "description": "Real estate technology enabling instant home selling with guaranteed offers",
+    "website": "https://properly.ca",
+    "industry": "PropTech",
+    "stage": "Series B",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "League",
+    "description": "Digital health platform and benefits administration",
+    "website": "https://league.com",
+    "industry": "HealthTech",
+    "stage": "Series D",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "Faire",
+    "description": "Online wholesale marketplace connecting retailers with emerging brands",
+    "website": "https://faire.com",
+    "industry": "E-commerce",
+    "stage": "Unicorn",
+    "location": {"city": "Kitchener-Waterloo", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "Wealthsimple",
+    "description": "Digital investment and financial services platform",
+    "website": "https://wealthsimple.com",
+    "industry": "Fintech",
+    "stage": "Unicorn",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "Shopify",
+    "description": "E-commerce platform enabling businesses to sell online and in retail locations",
+    "website": "https://shopify.com",
+    "industry": "E-commerce",
+    "stage": "Public",
+    "location": {"city": "Ottawa", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "1Password",
+    "description": "Password management and enterprise security platform",
+    "website": "https://1password.com",
+    "industry": "Cybersecurity",
+    "stage": "Series C",
+    "location": {"city": "Toronto", "province": "Ontario", "country": "Canada"}
+  },
+  {
+    "name": "Verafin",
+    "description": "Fraud detection and anti-money laundering software for financial institutions (acquired by Nasdaq)",
+    "website": "https://verafin.com",
+    "industry": "Fintech",
+    "stage": "Acquired",
+    "location": {"city": "St. John's", "province": "Newfoundland", "country": "Canada"}
+  },
+  {
+    "name": "Lightspeed Commerce",
+    "description": "Cloud-based POS and e-commerce platform for retailers and restaurants",
+    "website": "https://lightspeedhq.com",
+    "industry": "Retail Tech",
+    "stage": "Public",
+    "location": {"city": "Montreal", "province": "Quebec", "country": "Canada"}
+  }
+]
